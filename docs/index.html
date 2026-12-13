@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="지원한 회사의 단계와 마감을 한 화면에서 관리하는 보드">
+    <title>취업 지원 현황</title>
+    <script type="module" crossorigin src="./assets/index-BdVFcGxB.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/theme-BHz1lJ8E.js">
+    <link rel="stylesheet" crossorigin href="./assets/theme-C1WGfpXP.css">
+  </head>
+  <body>
+    <header class="top">
+      <h1><span class="logo" aria-hidden="true"></span>취업 지원 현황</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html" aria-current="page">보드</a></li>
+          <li><a href="about.html">만든 사람</a></li>
+        </ul>
+      </nav>
+      <button type="button" id="theme" class="theme">다크</button>
+    </header>
+    <main class="layout">
+      <aside class="panel">
+        <h2>지원 추가</h2>
+        <form id="form">
+          <label>회사 <input name="company" required maxlength="30"></label>
+          <label>포지션 <input name="position" required maxlength="40"></label>
+          <label>직무
+            <select name="role" required>
+              <option value="">선택</option>
+              <option>프론트엔드</option>
+              <option>백엔드</option>
+              <option>풀스택</option>
+              <option>데이터</option>
+              <option>기타</option>
+            </select>
+          </label>
+          <label>마감일 <input name="deadline" type="date" required></label>
+          <label>메모 <textarea name="note" rows="3" maxlength="200"></textarea></label>
+          <p id="error" class="error" role="alert"></p>
+          <button type="submit">추가</button>
+        </form>
+        <button type="button" id="reset" class="reset">처음 데이터로</button>
+      </aside>
+      <section class="content" aria-label="지원 현황">
+        <ul id="stats" class="bento"></ul>
+        <p id="state" class="state" role="status"></p>
+        <div id="board" class="board"></div>
+      </section>
+    </main>
+    <footer>
+      <p>취업 준비 기록 · 회사 이름은 모두 예시입니다</p>
+    </footer>
+  </body>
+</html>
