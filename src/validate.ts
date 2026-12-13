@@ -36,7 +36,7 @@ export function isJob(v: unknown): v is Job {
   );
 }
 
-// 우선순위가 없는 글은 기본값 '보통' 을 채운 뒤에 확인한다(Day 13 의 toInquiry 와 같은 방법)
+// 지원 의지(priority)가 없는 글은 기본값 '보통' 을 채운 뒤에 확인한다 — 형식이 바뀌어도 저장한 글을 잃지 않게
 function toJob(v: unknown): Job | null {
   if (!isRecord(v)) {
     return null;

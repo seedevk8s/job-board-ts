@@ -1,5 +1,5 @@
 /*
- * main.ts — 파일을 연결하고 이벤트를 처리한다(Day 13 의 main.ts 와 같은 구조).
+ * main.ts — 파일을 연결하고 이벤트를 처리한다(고객 문의 관리의 main.ts 와 같은 구조).
  *
  *   main.ts ─┬─ data.ts      지원 데이터와 함수(DOM 없음)
  *            ├─ storage.ts   저장 · 읽기 ─┐
